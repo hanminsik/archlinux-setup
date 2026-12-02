@@ -160,7 +160,7 @@ echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] 필요 서비스 시작\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 
-sudo systemctl enable --now paccache.timer bluetooth.service fstrim.timer cronie.service
+sudo systemctl enable --now paccache.timer fstrim.timer cronie.service
 
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
