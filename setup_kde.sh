@@ -82,7 +82,7 @@ echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] 필요한 AUR 패키지 설치 시작\
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 
-yay -S --needed --noconfirm clion clion-jre kdotool qview cachydpi
+yay -S --needed --noconfirm clion clion-jre kdotool qview cachydpi sunshine
 
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
