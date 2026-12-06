@@ -315,8 +315,8 @@ echo -e "${GREEN}#########################################################${NC}\
 echo -e "${GREEN}#########################################################${NC}\n"
 
 sudo mkdir -p /etc/keyd
-# 이미 파일/링크가 존재할 경우 강제 덮어쓰기 위해 -sf 옵션 사용
-sudo ln -sf "$HOME/.config/keyd/default.conf" /etc/keyd/default.conf
+sudo ln -sf ~/.config/keyd/G502_HERO.conf /etc/keyd/G502_HERO.conf
+sudo ln -sf ~/.config/keyd/FC210TP.conf /etc/keyd/FC210TP.conf
 sudo keyd reload
 
 echo -e "${GREEN}#########################################################${NC}\n"
