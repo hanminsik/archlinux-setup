@@ -82,7 +82,7 @@ echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] 필요한 AUR, Flatpak 패키지 설�
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 
-yay -S --needed --noconfirm clion clion-jre kdotool qview cachydpi sunshine
+yay -S --needed --noconfirm clion clion-jre kdotool qview cachydpi sunshine brave-origin-bin
 flatpak install flathub com.usebottles.bottles -y
 
 echo -e "${GREEN}#########################################################${NC}\n"
