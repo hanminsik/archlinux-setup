@@ -179,7 +179,7 @@ echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] 필요 서비스 시작\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 
-sudo systemctl enable --now paccache.timer bluetooth.service fstrim.timer keyd cachydpi.service cronie.service
+sudo systemctl enable --now bluetooth.service cachydpi.service cronie.service fstrim.timer keyd paccache.timer plasma-powerdevil.service
 systemctl --user enable --now app-dev.lizardbyte.app.Sunshine
 
 
