@@ -199,13 +199,11 @@ echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] 커널 파라미터 최적화 설정\n
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 
-for param in "mitigations=off" "cpufreq.default_governor=performance"; do
+for param in "mitigations=off" "intel_pstate=passive" "cpufreq.default_governor=performance"; do
   if ! grep -q "$param" /etc/kernel/cmdline; then
     sudo sed -i "s/$/ $param/" /etc/kernel/cmdline
   fi
 done
-
-systemctl --user mask plasma-powerdevil.service 2>/dev/null || true
 
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
