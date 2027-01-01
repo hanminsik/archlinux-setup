@@ -82,7 +82,7 @@ echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] 필요한 AUR 패키지 설치 시작\
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 
-yay -S --needed --noconfirm kdotool qview cachydpi sunshine brave-origin-bin visual-studio-code-bin
+yay -S --needed --noconfirm kdotool qview cachydpi brave-origin-bin visual-studio-code-bin
 
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
@@ -156,31 +156,12 @@ echo -e "${GREEN}#########################################################${NC}\
 
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
-echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] sunshine에 권한 부여\n"
-echo -e "${GREEN}#########################################################${NC}\n"
-echo -e "${GREEN}#########################################################${NC}\n"
-
-sudo setcap cap_sys_admin+p $(readlink -f $(which sunshine))
-
-echo -e "${GREEN}#########################################################${NC}\n"
-echo -e "${GREEN}#########################################################${NC}\n"
-echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] sunshine에 권한 부여  ${GREEN}완료${NC}\n"
-echo -e "${GREEN}#########################################################${NC}\n"
-echo -e "${GREEN}#########################################################${NC}\n"
-
-
-
-
-
-echo -e "${GREEN}#########################################################${NC}\n"
-echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "\n[$(date '+%Y-%m-%d %H:%M:%S')] 필요 서비스 시작\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
 
 sudo systemctl enable --now bluetooth.service cachydpi.service cronie.service fstrim.timer keyd paccache.timer
-systemctl --user enable --now app-dev.lizardbyte.app.Sunshine plasma-powerdevil.service
-
+systemctl --user enable --now plasma-powerdevil.service
 
 echo -e "${GREEN}#########################################################${NC}\n"
 echo -e "${GREEN}#########################################################${NC}\n"
